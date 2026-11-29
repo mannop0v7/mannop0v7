@@ -1,60 +1,35 @@
-<div align="center">
-  
-# Hey there! 👋 I'm Emmanuel
+<img src="./atlas-banner.svg" alt="ATLAS — Emmanuel Mannopov, Full-Stack Python Developer" width="100%">
 
-### **Full-Stack Developer | Penetration Tester | Tech Video Creator**
+<p align="center">
+  <a href="#about-me"><img alt="Focus: Full-Stack Python" src="https://img.shields.io/badge/Focus-Full--Stack%20Python-A674CA?style=flat-square&labelColor=2A1D35"></a>
+  <a href="#tech-stack"><img alt="Track: Information Security" src="https://img.shields.io/badge/Track-Information%20Security-885FA8?style=flat-square&labelColor=2A1D35"></a>
+  <a href="https://github.com/mannop0v7?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-674980?style=flat-square&logo=github&labelColor=2A1D35"></a>
+</p>
 
+<p align="center">
+  <a href="https://www.instagram.com/mannopov.codes/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-mannopov.codes-7A549B?style=flat-square&logo=instagram&labelColor=2A1D35"></a>
+  <a href="https://youtube.com/@mannop0v7"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Tech%20videos-7A549B?style=flat-square&logo=youtube&labelColor=2A1D35"></a>
+</p>
 
+## About Me
 
-</div>
+I'm **Emmanuel Mannopov**, a full-stack Python developer based in Andijan, Uzbekistan. I build web applications from responsive interfaces to Python backends.
 
----
+I study Information Security at **Andijan State University**. I practice web security in labs and share what I learn through tech videos.
 
-### 💻 About Me
+## Tech Stack
 
-I design, build, and secure web applications, and break things down to explain how they work. 
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" alt="Python, JavaScript, HTML, CSS, Git, GitHub, and VS Code" height="40">
 
-If a new technology or security vulnerability pops up, chances are I'll study its mechanism in my lab and make a video about it. My goal is to make tech and ethical hacking simple, deep, and practical.
+| Area | Technologies |
+| --- | --- |
+| Backend | Python |
+| Frontend | HTML · CSS · JavaScript |
+| Workflow | Git · GitHub · VS Code |
+| Security labs | Kali Linux · Burp Suite |
 
----
+## Featured Projects
 
-### 🛠️ Tech Stack & Tools
+<a href="https://freds-cafe-concept.pages.dev/"><img src="./freds-cafe-card.svg" alt="Fred’s Café Concept — open the live demo" width="540"></a>
 
-* **Languages & Web:** HTML, CSS, JavaScript, [Backend Tech]
-* **Cybersecurity & Pentesting:** Kali Linux, Burp Suite, Metasploit
-* **Content Creation:** Adobe Premiere Pro (on MSI Katana)
-
----
-
----
-
-### ⚡ Fun Facts & Hobbies
-
-* 💻 **Studies:** Majoring in Information Security at Andijan State University.
-* 🎮 **Gaming:** Playing eFootball on Steam using an Xbox 360 controller in my free time.
-* 🎥 **Media:** Creating tech content focusing on Web Dev, AI, and Cybersecurity.
-* 🏡 **Hobbies:** Programming, ethical hacking, video editing, and working on minimalist home designs.
-
----
-
-### 📫 Connect with Me
-
-<div align="center">
-
-  <a href="https://youtube.com/@mannop0v7?si=8PY6oHS_vkHPzWIM">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://www.instagram.com/mannopov.codes/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:abdumannopmannopov@yandex.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-
-</div>
-
----
-
-<div align="center">
-  <i>"Simple ➔ Deep ➔ Practical"</i>
-</div>
+Responsive café website concept featuring an English and Spanish digital menu, a gallery, and visitor information.
