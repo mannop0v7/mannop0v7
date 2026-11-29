@@ -33,3 +33,9 @@ I study Information Security at **Andijan State University**. I practice web sec
 <a href="https://freds-cafe-concept.pages.dev/"><img src="./freds-cafe-card.svg" alt="Fred’s Café Concept — open the live demo" width="540"></a>
 
 Responsive café website concept featuring an English and Spanish digital menu, a gallery, and visitor information.
+
+
+## In Progress
+
+- [Web Rebuild Labs](https://github.com/mannop0v7/web-rebuild-labs) — 12 weeks of hands-on HTML, CSS, JavaScript, Python and SQL practice.
+- [Booking Desk](https://github.com/mannop0v7/booking-desk) — a Django and PostgreSQL appointment booking project in planning.
